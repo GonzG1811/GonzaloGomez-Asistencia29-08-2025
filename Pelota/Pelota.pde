@@ -28,6 +28,6 @@ void draw() {
   }
 
   // dibujar pelota
-  fill(200, 50, 150);
+  fill(#5092AF);
   circle(x, y, r*2);
 }
