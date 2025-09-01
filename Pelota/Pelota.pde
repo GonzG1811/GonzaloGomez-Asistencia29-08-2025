@@ -1,6 +1,6 @@
 // Pelota que rebota de arriba a abajo
 float x, y;     // posición
-float dy = 3;   // velocidad en y
+float dy = 5;   // velocidad en y
 float r  = 25;  // radio de la pelota
 
 void setup() {
@@ -28,6 +28,6 @@ void draw() {
   }
 
   // dibujar pelota
-  fill(200, 50, 150);
+  fill(#5092AF);
   circle(x, y, r*2);
 }
